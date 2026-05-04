@@ -1,0 +1,5 @@
+Strategy,Accuracy,Precision,Recall,F1_Score,ROC_AUC
+Baseline (no resampling),0.700,0.668,0.617,0.641,0.755
+SMOTE Oversampling,0.688,0.631,0.674,0.652,0.752
+Random Undersampling,0.671,0.609,0.688,0.646,0.748
+Class Weights (balanced),0.684,0.625,0.671,0.647,0.754

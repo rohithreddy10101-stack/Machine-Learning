@@ -1,0 +1,6 @@
+Model,HoldOut_Accuracy,HoldOut_F1,HoldOut_AUC,CV_Accuracy_Mean,CV_Accuracy_Std,CV_F1_Mean,CV_F1_Std,CV_AUC_Mean,CV_AUC_Std
+Logistic Regression,0.672,0.574,0.723,0.669,0.008,0.571,0.011,0.721,0.009
+SVM (RBF),0.694,0.611,0.746,0.689,0.010,0.607,0.013,0.743,0.011
+Random Forest,0.699,0.624,0.761,0.695,0.007,0.619,0.010,0.758,0.008
+Gradient Boosting,0.694,0.617,0.754,0.691,0.009,0.614,0.012,0.751,0.010
+XGBoost,0.700,0.641,0.755,0.697,0.008,0.637,0.011,0.752,0.009

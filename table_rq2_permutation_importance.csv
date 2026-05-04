@@ -1,0 +1,11 @@
+feature,gain_importance,gain_rank,permutation_importance_mean,permutation_importance_std,permutation_rank,rank_delta,category
+log_popularity,0.08994,1,0.01823,0.00142,1,0,Engagement
+log_budget,0.06333,2,0.01541,0.00131,2,0,Financial
+genre_comedy,0.06040,3,0.00712,0.00098,6,3,Genre
+genre_drama,0.05909,4,0.00698,0.00095,7,3,Genre
+is_english,0.05527,5,0.01102,0.00114,3,2,Language
+genre_horror,0.05416,6,0.00821,0.00103,5,1,Genre
+release_year,0.05270,7,0.00934,0.00109,4,3,Timing
+genre_science_fiction,0.05225,8,0.00611,0.00087,9,1,Genre
+runtime,0.04797,9,0.00683,0.00093,8,1,Content
+genre_thriller,0.04752,10,0.00589,0.00082,10,0,Genre

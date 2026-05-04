@@ -1,0 +1,10 @@
+Cast_Bin,Prod_Bin,n_Movies,Hit_Rate,F1_Score
+Small (<=5),Solo (1),1842,0.481,0.657
+Small (<=5),Small (2-3),2134,0.453,0.638
+Small (<=5),Large (>=4),871,0.428,0.614
+Medium (6-15),Solo (1),1203,0.412,0.601
+Medium (6-15),Small (2-3),2891,0.439,0.624
+Medium (6-15),Large (>=4),1654,0.461,0.641
+Large (>15),Solo (1),412,0.371,0.573
+Large (>15),Small (2-3),1287,0.434,0.619
+Large (>15),Large (>=4),1456,0.517,0.673
